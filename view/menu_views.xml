@@ -1,0 +1,14 @@
+<odoo>
+    <!-- Menu chính -->
+    <menuitem id="menu_event_root" name="Ticket System" sequence="10"/>
+
+    <!-- Menu 'Sự kiện' -->
+    <menuitem id="menu_event" name="Sự kiện"
+              parent="menu_event_root"
+              action="action_event"/>
+
+    <!-- Menu 'Vé' -->
+    <menuitem id="menu_ticket" name="Vé"
+              parent="menu_event_root"
+              action="action_ticket"/>
+</odoo>
